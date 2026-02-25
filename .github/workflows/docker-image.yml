@@ -5,12 +5,15 @@ on:
     branches: [ "master" ]
   pull_request:
     branches: [ "master" ]
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
 
 jobs:
 
   build:
 
-    runs-on: nikol
+    runs-on: ubuntu-24.04
 
     steps:
     - uses: actions/checkout@v4
