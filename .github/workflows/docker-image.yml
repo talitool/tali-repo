@@ -1,4 +1,4 @@
-name: label nikol org runner group koren
+name: wf tali-repo
 
 on:
   push:
